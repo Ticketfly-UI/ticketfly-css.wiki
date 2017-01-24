@@ -1,4 +1,4 @@
-Here is a concat of all the CSS available and imported to ticketfly-css to make it easier to find classnames for development. This should be updated to an actual, organized reference eventually. 
+Here is a concat of all the CSS available to `ticketfly-css` to make it easier to find classnames for development. This should be updated to an actual, organized reference eventually. 
 
 ```css
 /*  ticketfly-css-box-objects/index.css  */
